@@ -1,9 +1,19 @@
 {
-  "time": "2026-12-05T10:07:16+00:00",
+  "time": "2026-12-05T10:14:40+00:00",
   "mode": "push",
   "ok": true,
-  "note": "nothing to post",
+  "item": "20261205-monk-1-house-music-aging",
+  "media_id": "18158118964545444",
+  "permalink": "https://www.instagram.com/reel/DgkCrx9hkY5/",
+  "facebook": null,
+  "remove": "20261205-monk-1-house-music-aging",
   "log_tail": [
-    "nothing to post"
+    "token ok for @master__spirit via https://graph.facebook.com",
+    "resumable upload failed, falling back to video_url: POST https://rupload.facebook.com/ig-api-upload/v25.0/18124548965101117 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "status: IN_PROGRESS In Progress: Media is still being processed.",
+    "status: IN_PROGRESS In Progress: Media is still being processed.",
+    "status: IN_PROGRESS In Progress: Media is still being processed.",
+    "status: FINISHED Finished: Media has been uploaded and it is ready to be published.",
+    "POSTED 20261205-monk-1-house-music-aging: https://www.instagram.com/reel/DgkCrx9hkY5/"
   ]
 }
