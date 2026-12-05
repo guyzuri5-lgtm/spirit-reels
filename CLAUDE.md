@@ -5,8 +5,8 @@ This repo is the *technical pipeline only*. How the videos look and what they sa
 
 ## How it works
 1. A finished video is added to the queue (the `queue` branch) with `scripts/enqueue.py`.
-2. GitHub Actions (`.github/workflows/publish.yml`) posts the oldest queued video **twice a day**
-   (08:00 and 17:00 UTC), or immediately when an item is queued with `--now`.
+2. GitHub Actions (`.github/workflows/publish.yml`) posts the oldest queued video **once a day**
+   (17:00 UTC; Guy, 2026-12-05). A scheduled slot is skipped if something was posted in the last 12h, or immediately when an item is queued with `--now`.
 3. Before every post it checks the token belongs to @master__spirit and stops otherwise.
 4. Each post is logged in `posted/<id>.json` (with its permalink) and the run in `status/last_run.json`
    and `status/history.jsonl` on `main`. A failing item is retried; after 3 failures it is skipped.

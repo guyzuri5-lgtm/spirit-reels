@@ -1,12 +1,11 @@
 name: publish
 # Posts the next video from the `queue` branch to Instagram.
-# - twice a day on schedule (oldest item first)
+# - once a day on schedule (oldest item first; skipped if something was posted in the last 12h)
 # - right away when an item with "post_now": true is pushed to the queue branch
 # - manually from the Actions tab (optionally a specific item id)
 on:
   schedule:
-    - cron: '0 8 * * *'    # 10:00 Israel winter time (11:00 summer)
-    - cron: '0 17 * * *'   # 19:00 Israel winter time (20:00 summer)
+    - cron: '0 17 * * *'   # once a day: 19:00 Israel winter time (20:00 summer)
   push:
     branches: [queue]
   workflow_dispatch:

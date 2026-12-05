@@ -168,6 +168,19 @@ def publish_facebook(video, caption, cover=None):
     return {"video_id": vid, "permalink": None, "note": "still processing"}
 
 
+def posted_since(posted_dir, hours):
+    """Name of an item posted in the last `hours` hours, else None."""
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=hours)
+    for f in posted_dir.glob("*.json"):
+        try:
+            t = json.loads(f.read_text()).get("posted_at")
+            if t and dt.datetime.fromisoformat(t.replace("Z", "+00:00")) > cutoff:
+                return f.stem
+        except Exception:  # noqa: BLE001
+            continue
+    return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--queue", required=True)
@@ -182,6 +195,11 @@ def main():
         if not TOKEN:
             raise SystemExit("IG_ACCESS_TOKEN secret is missing")
         fails = json.loads(pathlib.Path(a.failures).read_text()) if a.failures and pathlib.Path(a.failures).exists() else {}
+        recent = posted_since(pathlib.Path(a.posted), hours=12) if a.mode == "schedule" else None
+        if recent:  # one post a day: a "post now" earlier today takes the day's slot
+            res.update(ok=True, note=f"already posted today ({recent})")
+            log(f"already posted in the last 12h ({recent}); one post a day, skipping this slot")
+            return
         item, meta = pick_item(pathlib.Path(a.queue), a.mode, a.only, fails)
         if not item:
             res.update(ok=True, note="nothing to post")
