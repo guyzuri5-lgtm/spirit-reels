@@ -1,21 +1,16 @@
 {
-  "time": "2026-12-06T23:06:39+00:00",
+  "time": "2026-12-08T05:33:40+00:00",
   "mode": "schedule",
   "ok": true,
-  "item": "20261205-monk-3-turtle-breath",
-  "media_id": "17919676755557726",
-  "permalink": "https://www.instagram.com/reel/Dgn_07_Idg-/",
+  "item": "20261205-monk-4-relationship-mirror",
+  "media_id": "18109462229363807",
+  "permalink": "https://www.instagram.com/reel/DgrQ1oYRwdK/",
   "facebook": null,
-  "remove": "20261205-monk-3-turtle-breath",
+  "remove": "20261205-monk-4-relationship-mirror",
   "log_tail": [
     "token ok for @master__spirit via https://graph.facebook.com",
-    "resumable upload failed, falling back to video_url: POST https://rupload.facebook.com/ig-api-upload/v25.0/18124671647101117 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-    "status: IN_PROGRESS In Progress: Media is still being processed.",
-    "status: IN_PROGRESS In Progress: Media is still being processed.",
-    "status: IN_PROGRESS In Progress: Media is still being processed.",
-    "status: IN_PROGRESS In Progress: Media is still being processed.",
-    "status: IN_PROGRESS In Progress: Media is still being processed.",
+    "uploaded: {'success': True, 'message': 'Upload Successful.'}",
     "status: FINISHED Finished: Media has been uploaded and it is ready to be published.",
-    "POSTED 20261205-monk-3-turtle-breath: https://www.instagram.com/reel/Dgn_07_Idg-/"
+    "POSTED 20261205-monk-4-relationship-mirror: https://www.instagram.com/reel/DgrQ1oYRwdK/"
   ]
 }
