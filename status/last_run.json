@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-08T05:33:40+00:00",
+  "time": "2026-12-09T02:19:53+00:00",
   "mode": "schedule",
   "ok": true,
-  "item": "20261205-monk-4-relationship-mirror",
-  "media_id": "18109462229363807",
-  "permalink": "https://www.instagram.com/reel/DgrQ1oYRwdK/",
+  "item": "20261205-monk-5-frequency-balance",
+  "media_id": "17984320125132094",
+  "permalink": "https://www.instagram.com/reel/DgtfdJJReg1/",
   "facebook": null,
-  "remove": "20261205-monk-4-relationship-mirror",
+  "remove": "20261205-monk-5-frequency-balance",
   "log_tail": [
     "token ok for @master__spirit via https://graph.facebook.com",
     "uploaded: {'success': True, 'message': 'Upload Successful.'}",
     "status: FINISHED Finished: Media has been uploaded and it is ready to be published.",
-    "POSTED 20261205-monk-4-relationship-mirror: https://www.instagram.com/reel/DgrQ1oYRwdK/"
+    "POSTED 20261205-monk-5-frequency-balance: https://www.instagram.com/reel/DgtfdJJReg1/"
   ]
 }
