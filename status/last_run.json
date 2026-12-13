@@ -1,9 +1,21 @@
 {
-  "time": "2026-12-12T15:58:48+00:00",
-  "mode": "push",
+  "time": "2026-12-13T06:47:14+00:00",
+  "mode": "schedule",
   "ok": true,
-  "note": "nothing to post",
+  "item": "20261212-monk-kundalini-csf",
+  "media_id": "18147264046614946",
+  "permalink": "https://www.instagram.com/reel/Dg4RUJvRgK6/",
+  "facebook": null,
+  "remove": "20261212-monk-kundalini-csf",
   "log_tail": [
-    "nothing to post"
+    "token ok for @master__spirit via https://graph.facebook.com",
+    "resumable upload failed, falling back to video_url: POST https://rupload.facebook.com/ig-api-upload/v25.0/18125224952101117 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "status: IN_PROGRESS In Progress: Media is still being processed.",
+    "status: IN_PROGRESS In Progress: Media is still being processed.",
+    "status: IN_PROGRESS In Progress: Media is still being processed.",
+    "status: IN_PROGRESS In Progress: Media is still being processed.",
+    "status: IN_PROGRESS In Progress: Media is still being processed.",
+    "status: FINISHED Finished: Media has been uploaded and it is ready to be published.",
+    "POSTED 20261212-monk-kundalini-csf: https://www.instagram.com/reel/Dg4RUJvRgK6/"
   ]
 }
