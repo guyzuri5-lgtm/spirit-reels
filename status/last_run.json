@@ -1,16 +1,9 @@
 {
-  "time": "2026-12-14T06:57:19+00:00",
+  "time": "2026-12-15T13:12:46+00:00",
   "mode": "schedule",
   "ok": true,
-  "item": "20261213-monk-stop-forgiving",
-  "media_id": "17944476834387952",
-  "permalink": "https://www.instagram.com/reel/Dg63Lk2Bcp1/",
-  "facebook": null,
-  "remove": "20261213-monk-stop-forgiving",
+  "note": "nothing to post",
   "log_tail": [
-    "token ok for @master__spirit via https://graph.facebook.com",
-    "uploaded: {'success': True, 'message': 'Upload Successful.'}",
-    "status: FINISHED Finished: Media has been uploaded and it is ready to be published.",
-    "POSTED 20261213-monk-stop-forgiving: https://www.instagram.com/reel/Dg63Lk2Bcp1/"
+    "nothing to post"
   ]
 }
