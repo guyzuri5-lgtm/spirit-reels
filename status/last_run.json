@@ -1,9 +1,16 @@
 {
-  "time": "2026-12-17T12:44:32+00:00",
-  "mode": "push",
+  "time": "2026-12-17T20:58:49+00:00",
+  "mode": "schedule",
   "ok": true,
-  "note": "nothing to post",
+  "item": "20261217-monk-anger-is-sacred",
+  "media_id": "17960153151325384",
+  "permalink": "https://www.instagram.com/reel/DhEF3RfBVo1/",
+  "facebook": null,
+  "remove": "20261217-monk-anger-is-sacred",
   "log_tail": [
-    "nothing to post"
+    "token ok for @master__spirit via https://graph.facebook.com",
+    "uploaded: {'success': True, 'message': 'Upload Successful.'}",
+    "status: FINISHED Finished: Media has been uploaded and it is ready to be published.",
+    "POSTED 20261217-monk-anger-is-sacred: https://www.instagram.com/reel/DhEF3RfBVo1/"
   ]
 }
