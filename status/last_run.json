@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-17T20:58:49+00:00",
+  "time": "2026-12-18T20:57:49+00:00",
   "mode": "schedule",
   "ok": true,
-  "item": "20261217-monk-anger-is-sacred",
-  "media_id": "17960153151325384",
-  "permalink": "https://www.instagram.com/reel/DhEF3RfBVo1/",
+  "item": "20261217-monk-ego-best-friend",
+  "media_id": "18097485071695681",
+  "permalink": "https://www.instagram.com/reel/DhGqjC7tL2I/",
   "facebook": null,
-  "remove": "20261217-monk-anger-is-sacred",
+  "remove": "20261217-monk-ego-best-friend",
   "log_tail": [
     "token ok for @master__spirit via https://graph.facebook.com",
     "uploaded: {'success': True, 'message': 'Upload Successful.'}",
     "status: FINISHED Finished: Media has been uploaded and it is ready to be published.",
-    "POSTED 20261217-monk-anger-is-sacred: https://www.instagram.com/reel/DhEF3RfBVo1/"
+    "POSTED 20261217-monk-ego-best-friend: https://www.instagram.com/reel/DhGqjC7tL2I/"
   ]
 }
