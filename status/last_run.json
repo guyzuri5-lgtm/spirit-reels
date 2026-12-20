@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-19T20:04:30+00:00",
+  "time": "2026-12-20T20:29:13+00:00",
   "mode": "schedule",
   "ok": true,
-  "item": "20261217-monk-meditation-escape",
-  "media_id": "17921993442262639",
-  "permalink": "https://www.instagram.com/reel/DhJJPXNPQVc/",
+  "item": "20261217-monk-stop-being-good",
+  "media_id": "18131298713473010",
+  "permalink": "https://www.instagram.com/reel/DhLw3fhzQ3t/",
   "facebook": null,
-  "remove": "20261217-monk-meditation-escape",
+  "remove": "20261217-monk-stop-being-good",
   "log_tail": [
     "token ok for @master__spirit via https://graph.facebook.com",
     "uploaded: {'success': True, 'message': 'Upload Successful.'}",
     "status: FINISHED Finished: Media has been uploaded and it is ready to be published.",
-    "POSTED 20261217-monk-meditation-escape: https://www.instagram.com/reel/DhJJPXNPQVc/"
+    "POSTED 20261217-monk-stop-being-good: https://www.instagram.com/reel/DhLw3fhzQ3t/"
   ]
 }
